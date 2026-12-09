@@ -1,0 +1,22 @@
+proxies:
+  - name: Codespace练手
+    type: vless
+    server: absent-allocated-naturals-showtimes.trycloudflare.com
+    port: 443
+    uuid: cda3b9b4-98f4-4684-b8f5-422728495cd6
+    network: ws
+    tls: true
+    servername: absent-allocated-naturals-showtimes.trycloudflare.com
+    udp: false
+    ws-opts:
+      path: /ws
+      headers:
+        Host: absent-allocated-naturals-showtimes.trycloudflare.com
+proxy-groups:
+  - name: 总模式
+    type: select
+    proxies:
+      - Codespace练手
+      - DIRECT
+rules:
+  - MATCH,总模式
